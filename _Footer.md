@@ -1,0 +1,1 @@
+`YottaDB - Rock solid. Lightning fast. Secure. Pick any three.`
